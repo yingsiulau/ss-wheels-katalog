@@ -1,8 +1,238 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ss.wheels-felgenshop.ch/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83593872.jpg</image:loc>
+      <image:title>BBS Le Mans 19 Zoll Nachbau</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83515688.jpg</image:loc>
+      <image:title>BMW Styling 65 Design 18 Zoll Breitversion</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83499366.jpg</image:loc>
+      <image:title>Breyton Race CS 19 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_79977973.jpg</image:loc>
+      <image:title>HAXER HX036 19 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75490706.jpg</image:loc>
+      <image:title>BMW Styling 24 Design 17 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_73289335.jpg</image:loc>
+      <image:title>ALPINA Design 21&quot; Iron Forged</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_69665700.jpg</image:loc>
+      <image:title>BMW Styling 128 Design 19 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83191947.jpg</image:loc>
+      <image:title>Orig. Mercedes-Benz E-Klasse 16 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_71997144.jpg</image:loc>
+      <image:title>OZ Futura Design 18 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_71711587.jpg</image:loc>
+      <image:title>BBS RS 2 Design 18 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75089764.jpg</image:loc>
+      <image:title>YKW 5-Speichen Design 17 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_69118672.jpg</image:loc>
+      <image:title>BMW Alpina Classic Design 18 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_76297388.jpg</image:loc>
+      <image:title>BBS RS 2 Design HX025 (17/18 Zoll)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_71418201.jpg</image:loc>
+      <image:title>Flow Forming Forged RS1 20 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75072891.jpg</image:loc>
+      <image:title>AC Schnitzer Typ 1 Design 17 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_73801443.jpg</image:loc>
+      <image:title>BMW Alpina Design 17/18/19 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_74851548.jpg</image:loc>
+      <image:title>BBS RS 2 Design 18 Zoll (Chrom-Option)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75503651.jpg</image:loc>
+      <image:title>AC Schnitzer Typ 2 Design 19 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75640592.jpg</image:loc>
+      <image:title>HAXER HX09 F Design 19 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w01_DaTYqeksZaE.jpg</image:loc>
+      <image:title>AC Schnitzer Typ 1 Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w02_DWowJunDHbL.jpg</image:loc>
+      <image:title>BBS RS2 Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w03_DWkD_J4DA-4.jpg</image:loc>
+      <image:title>BBS Le Mans Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w05_DWQ_dJ9jA-e.jpg</image:loc>
+      <image:title>BMW Alpina Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w06_DWOajDtDLK0.jpg</image:loc>
+      <image:title>RS1 Forged for BMW</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w07_DVqVQnxjDyR.jpg</image:loc>
+      <image:title>BMW CSL Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w08_DU5ctcpjK2R.jpg</image:loc>
+      <image:title>KE Motorsport</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w09_DTjAJ_wjEfa.jpg</image:loc>
+      <image:title>5 Doublespoke Dynamic</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w10_DSlXcyCDJx8.jpg</image:loc>
+      <image:title>Performance Line V</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w11_DShuxw1DPNL.jpg</image:loc>
+      <image:title>BBS Le Mans Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/w12_DRyzHc5DAxA.jpg</image:loc>
+      <image:title>Mercedes-Benz Aero 3 Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/fb03_amg_monoblock.jpg</image:loc>
+      <image:title>Mercedes Benz AMG Monoblock</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/fb04_amg_aero3_repl.jpg</image:loc>
+      <image:title>Mercedes AMG Aero 3 Replica</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/fb05_bbs_rs_3teilig.jpg</image:loc>
+      <image:title>BBS RS Design (3-teilig, forged)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/fb06_bbs_rs_5120_5112.jpg</image:loc>
+      <image:title>BBS RS Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/fb08_styling37.jpg</image:loc>
+      <image:title>BMW Styling 37 Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/fb09_bbs_rs_19_multi.jpg</image:loc>
+      <image:title>BBS RS Design (Multi-Lochkreis)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/fb19_alpina19.jpg</image:loc>
+      <image:title>BMW Alpina Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/fb20_bbs_rf.jpg</image:loc>
+      <image:title>BBS RF Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/fb21_bbs_e88.jpg</image:loc>
+      <image:title>BBS E88 Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_71435811.jpg</image:loc>
+      <image:title>Orig. BBS RS 17 Zoll für BMW</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_71435700.jpg</image:loc>
+      <image:title>Carline CM6 Einzelanfertigung</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_73874198.jpg</image:loc>
+      <image:title>BBS RC090 Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_72547853.jpg</image:loc>
+      <image:title>BMW Styling 166 Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_73830932.jpg</image:loc>
+      <image:title>WORK VS XV Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_70229748.jpg</image:loc>
+      <image:title>BMW Styling 21 Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_68906895.jpg</image:loc>
+      <image:title>HARTGE Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75654301.jpg</image:loc>
+      <image:title>Forged SS Wheels</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_69794537.jpg</image:loc>
+      <image:title>Mercedes AMG Penta Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_69573269.jpg</image:loc>
+      <image:title>BBS RT88 Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_69547509.jpg</image:loc>
+      <image:title>AZEV A Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75643200.jpg</image:loc>
+      <image:title>FFC Forged Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_58525129.jpg</image:loc>
+      <image:title>NEU BMW E36 Motorhauben-Dichtung</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_63916686.jpg</image:loc>
+      <image:title>RAID Holzlenkrad für BMW, 365mm</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_76112964.jpg</image:loc>
+      <image:title>Orig. BMW 3er E36 Endschalldämpfer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_81532431.jpg</image:loc>
+      <image:title>Auspuffblenden / Endrohre Oval Duplex</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_77475894.jpg</image:loc>
+      <image:title>2× 245/35/17 Petlas Sommerreifen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_60574107.jpg</image:loc>
+      <image:title>BMW M3 E36 Wasserpumpe</image:title>
+    </image:image>
   </url>
 </urlset>
