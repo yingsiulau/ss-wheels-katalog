@@ -7,13 +7,14 @@ description: Gleicht den SS-Wheels-Shop (index.html) mit dem Tutti-Profil ab - P
 
 **Regel: Tutti ist massgebend.** Die Website wird an Tutti angepasst, nie umgekehrt. Tutti selbst wird nicht verändert.
 
-Ein GitHub-Workflow (`.github/workflows/tutti-sync.yml`) macht den Abgleich täglich automatisch
-und committet direkt auf `main`. Dieser Skill ist für den manuellen Lauf ("jetzt aktualisieren")
-und für das Nachpolieren neu angelegter Inserate.
+Der Abgleich läuft über `tools/tutti_sync.py` (nur Python + Pillow, kein Browser nötig). Es muss auf dem Mac
+des Nutzers laufen: **Tutti blockiert Rechenzentrums-IPs (GitHub Actions bekommt HTTP 403)** - ein GitHub-Workflow
+wurde deshalb am 2026-12-09 verworfen. Dieser Skill ist für den manuellen oder per Zeitplan gestarteten Lauf und
+für das Nachpolieren neu angelegter Inserate.
 
 ## Ablauf
 
-1. `git pull` (der Workflow committet selbständig, lokal kann etwas fehlen).
+1. `git pull`.
 2. Probelauf: `python3 tools/tutti_sync.py` – zeigt geänderte Preise, entfernte und neue Inserate, ändert nichts.
    - "Nichts zu tun" -> dem Nutzer kurz melden und aufhören.
    - "ABBRUCH: ..." -> Tutti blockiert evtl. oder das Profil war unvollständig. Nichts anwenden; per Browser
@@ -40,5 +41,4 @@ und für das Nachpolieren neu angelegter Inserate.
 ## Hinweise
 - Bilder liegen als Dateien in `img/<key>.jpg`, `const IMAGES` ist eine mehrzeilige Map `"key": "img/key.jpg"`.
   Nie Base64 in `index.html` einbetten (Seite war 12,6 MB, Google indexierte sie nicht).
-- Der Workflow wird nach ~60 Tagen ohne Repo-Aktivität von GitHub pausiert; dann in Actions wieder aktivieren.
-- Der Tutti-Stand wird vom Workflow nicht ins Artifact gespiegelt; das passiert nur über diesen Skill.
+- Tutti blockiert Rechenzentren (403): `tools/tutti_sync.py` nie in CI/Cloud laufen lassen, nur lokal.
