@@ -3,20 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ss.wheels-felgenshop.ch/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83593872.jpg</image:loc>
-      <image:title>BBS Le Mans 19 Zoll Nachbau</image:title>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83972262.jpg</image:loc>
+      <image:title>AXE EX18 20 Zoll Sommerräder</image:title>
     </image:image>
     <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83515688.jpg</image:loc>
       <image:title>BMW Styling 65 Design 18 Zoll Breitversion</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83499366.jpg</image:loc>
-      <image:title>Breyton Race CS 19 Zoll</image:title>
     </image:image>
     <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_79977973.jpg</image:loc>
@@ -41,10 +37,6 @@
     <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_71997144.jpg</image:loc>
       <image:title>OZ Futura Design 18 Zoll</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_71711587.jpg</image:loc>
-      <image:title>BBS RS 2 Design 18 Zoll</image:title>
     </image:image>
     <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75089764.jpg</image:loc>
@@ -209,6 +201,18 @@
     <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75643200.jpg</image:loc>
       <image:title>FFC Forged Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83862667.jpg</image:loc>
+      <image:title>AP Gewindefahrwerk für BMW 3er E46</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83938854.jpg</image:loc>
+      <image:title>Orig. BMW E65/E66 Individual Lenkrad</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84274049.jpg</image:loc>
+      <image:title>Orig. BMW M Technik Lenkräder E39/E38</image:title>
     </image:image>
     <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_58525129.jpg</image:loc>
