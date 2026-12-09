@@ -39,7 +39,7 @@ APPLY = "--apply" in sys.argv
 
 
 # ---------------------------------------------------------------- http
-def get(url, binary=False, referer=None, tries=4):
+def get(url, binary=False, referer=None, tries=3):
     """Return (status, body). Retries 429/5xx/timeouts; 404 is returned as is."""
     last = (0, b"" if binary else "")
     for attempt in range(tries):
@@ -47,7 +47,7 @@ def get(url, binary=False, referer=None, tries=4):
             "User-Agent": UA, "Accept-Language": "de-CH,de;q=0.9",
             **({"Referer": referer} if referer else {})})
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=20) as r:
                 data = r.read()
                 return r.status, (data if binary else data.decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
@@ -56,7 +56,7 @@ def get(url, binary=False, referer=None, tries=4):
             last = (e.code, b"" if binary else "")
         except Exception:
             last = (0, b"" if binary else "")
-        time.sleep(3 * (attempt + 1))
+        time.sleep(2 * (attempt + 1))
     return last
 
 
@@ -214,7 +214,17 @@ def save_image(listing, key):
 
 
 # ---------------------------------------------------------------- main
+def probe():
+    """Fail fast if Tutti blocks us (e.g. datacenter IPs) instead of crawling for minutes."""
+    status, page = get(f"{BASE}/de/vi/83191947", tries=2)
+    print(f"Tutti erreichbar? HTTP {status}", flush=True)
+    if status not in (200, 404) or (status == 200 and not next_data(page)):
+        print("ABBRUCH: Tutti liefert keine brauchbare Antwort (blockiert oder offline). Nichts geändert.")
+        sys.exit(1)
+
+
 def main():
+    probe()
     s = INDEX.read_text(encoding="utf-8")
     wm, wheels = load_block(s, "WHEELS")
     pm, parts = load_block(s, "PARTS")
@@ -224,7 +234,9 @@ def main():
 
     changed, gone, errors, build_id = [], [], [], None
     live = {}
-    for lid, (_, it) in site.items():
+    for n, (lid, (_, it)) in enumerate(site.items(), 1):
+        if n % 10 == 0:
+            print(f"  … {n}/{total} geprüft", flush=True)
         kind, val = fetch_listing(lid)
         if kind == "ok":
             live[lid] = val
