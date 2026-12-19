@@ -3,16 +3,48 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ss.wheels-felgenshop.ch/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83972262.jpg</image:loc>
-      <image:title>AXE EX18 20 Zoll Sommerräder</image:title>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84725454.jpg</image:loc>
+      <image:title>BBS LM Design 19 Zoll</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83515688.jpg</image:loc>
-      <image:title>BMW Styling 65 Design 18 Zoll Breitversion</image:title>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84724084.jpg</image:loc>
+      <image:title>HAXER HX036 19 Zoll 5×120</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84779133.jpg</image:loc>
+      <image:title>Orig. Mercedes-Benz 17 Zoll Winterräder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84779072.jpg</image:loc>
+      <image:title>Orig. BMW Styling 380 17 Zoll Sommerräder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84778991.jpg</image:loc>
+      <image:title>Orig. BMW Styling 162 18 Zoll Sommerräder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84726131.jpg</image:loc>
+      <image:title>BBS LM Design 18 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84725108.jpg</image:loc>
+      <image:title>BMW Styling 166 Design 19 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84719016.jpg</image:loc>
+      <image:title>BBS RS2 Design 19 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84718864.jpg</image:loc>
+      <image:title>FCC RS1 Forged 19 Zoll</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83972262.jpg</image:loc>
+      <image:title>AXE EX18 20 Zoll Sommerräder</image:title>
     </image:image>
     <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_79977973.jpg</image:loc>
@@ -131,10 +163,6 @@
       <image:title>BBS RS Design (3-teilig, forged)</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ss.wheels-felgenshop.ch/img/fb06_bbs_rs_5120_5112.jpg</image:loc>
-      <image:title>BBS RS Design</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/fb08_styling37.jpg</image:loc>
       <image:title>BMW Styling 37 Design</image:title>
     </image:image>
@@ -201,6 +229,10 @@
     <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_75643200.jpg</image:loc>
       <image:title>FFC Forged Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_84748415.jpg</image:loc>
+      <image:title>Orig. BMW M550i G30 Diffusor + Auspuffblenden</image:title>
     </image:image>
     <image:image>
       <image:loc>https://ss.wheels-felgenshop.ch/img/tutti_83862667.jpg</image:loc>
