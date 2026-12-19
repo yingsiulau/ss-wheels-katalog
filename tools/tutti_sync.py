@@ -320,6 +320,9 @@ def main():
         body = l["localization"].get("body") or ""
         is_wheel = bool(re.search(WHEEL_WORDS, title, re.I)) and bool(
             re.search(r"(Zoll|\"|″)|ET\s*\d", title + " " + body))
+        # e.g. "HAXER 19 Zoll HX036 5x120", "BBS LM Style 19 Zoll 5x112": size + bolt pattern in the title
+        if not is_wheel and re.search(r"\b(1[4-9]|2[0-3])\s*(Zoll|\"|″)", title, re.I) and re.search(r"\b[45]\s*[x×]\s*1\d{2}", title):
+            is_wheel = not re.search(r"Reifen|Pneu|Lenkrad|Fahrwerk|Auspuff|Diffusor", title, re.I)
         key = f"tutti_{l['_id']}"
         if not save_image(l, key):
             print(f"  Bild für {l['_id']} nicht ladbar – Inserat wird ohne Bild übersprungen")

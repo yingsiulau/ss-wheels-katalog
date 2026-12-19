@@ -26,6 +26,9 @@ für das Nachpolieren neu angelegter Inserate.
    - Titel kurz und sauber, `design`, `finish`, `fitment` (VA/HA), `bolts` (`5×120`), `bore`, `brands`, `condition`.
    - `desc` knapp und nur mit Fakten aus dem Tutti-Text, nichts erfinden.
    - Danach `python3 tools/build_seo.py` erneut ausführen.
+     `build_seo.py` erzeugt auch die Einzelseiten (`felgen/<slug>/`, `einzelteile/<slug>/`), die Kategorieseiten,
+     `404.html` und `sitemap.xml` (lastmod nur bei Änderung, Stand in `tools/seo_state.json`). Diese Ordner
+     werden bei jedem Lauf komplett neu geschrieben – nie von Hand bearbeiten, alles mitcommitten.
 5. Lokal prüfen: `python3 -m http.server 8765`, Seite öffnen, Anzahl Karten (Felgen + Einzelteile), keine kaputten
    Bilder (`img.complete && naturalWidth===0`), keine Konsolenfehler. Server wieder beenden.
 6. Commit (Attribution-Zeile aus der Session-Anweisung anhängen) und `git push`, dann auf GitHub Pages warten:
