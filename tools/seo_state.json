@@ -1,7 +1,7 @@
 {
 "/": {
-"d": "2026-12-19",
-"h": "9386bdaed28a41e165319fb03596bbfca8084151"
+"d": "2026-12-20",
+"h": "7cd1cb9ec2c8378471f3a1ba93afa87c4e653afe"
 },
 "/einzelteile/": {
 "d": "2026-12-19",
@@ -48,8 +48,8 @@
 "h": "d92d1c284dc82ef4235798eab1beaae1f5fd49c9"
 },
 "/felgen/": {
-"d": "2026-12-19",
-"h": "b53317cf0029571707a89c59a81d81e86d410abb"
+"d": "2026-12-20",
+"h": "81b34aaabb62b4c621cd3d5d4fb7c4f3e98ca655"
 },
 "/felgen/5-doublespoke-dynamic-19-zoll-5x112/": {
 "d": "2026-12-19",
@@ -64,8 +64,8 @@
 "h": "cc39b787ba64e9561a4c63cab79ced5b78d0a4e9"
 },
 "/felgen/ac-schnitzer-typ-2-design-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "36a532507d5d584c7b5323757a6a961a3e1b9519"
+"d": "2026-12-20",
+"h": "56e188f370880ef9cad0647542632cf2667ff91a"
 },
 "/felgen/alpina-design-21-iron-forged-21-zoll-5x112/": {
 "d": "2026-12-19",
@@ -108,12 +108,12 @@
 "h": "92bfdf82f7a8e3bb94ac569a8b1ccb395beb5aaa"
 },
 "/felgen/bbs-rs-2-design-18-zoll-chrom-option-5x120-5x114.3/": {
-"d": "2026-12-19",
-"h": "5329fdca35c129b591b66394642368233715acd3"
+"d": "2026-12-20",
+"h": "63c148441c05fd420a8954ea70f2bb8f2edfce60"
 },
 "/felgen/bbs-rs-2-design-hx025-17-18-zoll-5x120-5x112/": {
-"d": "2026-12-19",
-"h": "0e9e1c1bf613f78e2cfd325a07ea60f9d383d314"
+"d": "2026-12-20",
+"h": "0d1ec34a2079783b7259fb2e924944ea8c49b536"
 },
 "/felgen/bbs-rs-design-3-teilig-forged-17-zoll-5x120/": {
 "d": "2026-12-19",
@@ -136,8 +136,8 @@
 "h": "4312834b39bcafb8d164306b1abfd85878b58212"
 },
 "/felgen/bmw-alpina-classic-design-18-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "5141ff844bb6328a4eb55b466226107463f65fe1"
+"d": "2026-12-20",
+"h": "a40196274844dc0a5ce4db24bb9591dd95af3ceb"
 },
 "/felgen/bmw-alpina-design-17-18-19-zoll-4x100-5x100-5x120-5x112/": {
 "d": "2026-12-19",
@@ -152,20 +152,16 @@
 "h": "c75bd1caabc535038e28d912a000f57d5dca8179"
 },
 "/felgen/bmw-csl-design-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "e09691e375caa27e2163e536b40a5180758446ab"
+"d": "2026-12-20",
+"h": "e5d1c3d897f45d22df33b8380d2b3737aa69d646"
 },
 "/felgen/bmw-styling-128-design-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "2922bd0fd8ed805c4c5a0b3c8852368fc82b1ea2"
+"d": "2026-12-20",
+"h": "67a3bd8bb6772c412fbd37107a59e3c53fdc02ab"
 },
-"/felgen/bmw-styling-166-design-19-zoll-5x120-w26/": {
-"d": "2026-12-19",
-"h": "2af63e815b440d9767c59b109068219353e5c4de"
-},
-"/felgen/bmw-styling-166-design-19-zoll-5x120-w66/": {
-"d": "2026-12-19",
-"h": "fc33e292302217f32a814beb4f088cf68c4380b1"
+"/felgen/bmw-styling-166-design-19-zoll-5x120/": {
+"d": "2026-12-20",
+"h": "70a0f12a8a65b950c53e1a5797df0281bfc0721b"
 },
 "/felgen/bmw-styling-21-design-17-zoll-5x120/": {
 "d": "2026-12-19",
@@ -176,24 +172,28 @@
 "h": "1dc81529f3ab03a8469c9b26a79d4abff93de737"
 },
 "/felgen/bmw-styling-37-design-17-18-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "ed4d7973b22f7f848b5191e0c897047e26bff381"
+"d": "2026-12-20",
+"h": "527c74fad34cc428bdf84c756b6c3f18fa957b61"
+},
+"/felgen/bmw-styling-65-design-18-zoll-5x120/": {
+"d": "2026-12-20",
+"h": "1b74974a02c7caabae9a1274d167610fc6989ac2"
 },
 "/felgen/carline-cm6-einzelanfertigung-17-zoll-5x120/": {
 "d": "2026-12-19",
 "h": "080b42e575e7c2899780a1ba7fd41b6aa272ffd6"
 },
 "/felgen/fcc-rs1-forged-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "5c14a8cb09d8fc9204ddb0371ffc557da021d602"
+"d": "2026-12-20",
+"h": "6abfbf10226a42f427ebaa44a8b8d73a43f656e1"
 },
 "/felgen/ffc-forged-design-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "922b65320fc2d3fd9d6307d85038fec7c234a84f"
+"d": "2026-12-20",
+"h": "ed3f7731420ff27849b7465ca0d93c300872f53b"
 },
 "/felgen/flow-forming-forged-rs1-20-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "0166fa0d3e05b53af94bdcee787285b2a9f41ed7"
+"d": "2026-12-20",
+"h": "be2f700d9a03ff7c8235e2a76b43c6f27b969745"
 },
 "/felgen/forged-ss-wheels-22-zoll-5x112/": {
 "d": "2026-12-19",
@@ -204,20 +204,20 @@
 "h": "260287f6fc588cb54551a3bc79d34fe49f1f26fc"
 },
 "/felgen/haxer-hx036-19-zoll-5x120-5x112/": {
-"d": "2026-12-19",
-"h": "95651cd84e563f2bf742dd27510514def8f57e0b"
+"d": "2026-12-20",
+"h": "e9e25c5121fb0e4751e1fbf46adfc35837b680ab"
 },
 "/felgen/haxer-hx036-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "b38e87c97399fe3ece4aded007d7e3e000afe81b"
+"d": "2026-12-20",
+"h": "d435f7b547f48535dd07c586b56018e9a1adb845"
 },
 "/felgen/haxer-hx09-f-design-19-zoll-5x112/": {
 "d": "2026-12-19",
 "h": "972cd020db88f33032b697886ed41af5864f5f35"
 },
 "/felgen/ke-motorsport-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "9934e1d33d088cd88a65d19e73da05dbc2f4d1a9"
+"d": "2026-12-20",
+"h": "35f46a75ebf7cd3f06a4215dc6a7dd086b4a37bb"
 },
 "/felgen/mercedes-amg-aero-3-replica-17-18-19-zoll-5x112/": {
 "d": "2026-12-19",
@@ -240,8 +240,8 @@
 "h": "175cfff1e9b15ce11fed695f9c83a23794951d73"
 },
 "/felgen/orig-bmw-styling-162-18-zoll-sommerraeder-5x120/": {
-"d": "2026-12-19",
-"h": "2b813090c9409000576ddfcfdbefc4e5fffd2356"
+"d": "2026-12-20",
+"h": "c04d024af28e18a2e17db3fa485e25524c157213"
 },
 "/felgen/orig-bmw-styling-380-17-zoll-sommerraeder-5x120/": {
 "d": "2026-12-19",
@@ -256,20 +256,20 @@
 "h": "dc03f8723b251ec03836520561058c7b40ce7730"
 },
 "/felgen/oz-futura-design-18-zoll-5x120-5x112/": {
-"d": "2026-12-19",
-"h": "a3ded7129b9e049a93f23e2f5687a755ab9384fc"
+"d": "2026-12-20",
+"h": "7560059aa20e0712f5265bfcbb26c5a0df961cdb"
 },
 "/felgen/performance-line-v-19-zoll-5x112/": {
 "d": "2026-12-19",
 "h": "91a8a9c1d24cef94102673bd0e04cd4be932311a"
 },
 "/felgen/rs1-forged-for-bmw-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "3ecbe66fc169b674d7e8e5312f858eabed5e87d6"
+"d": "2026-12-20",
+"h": "de3a684e1ef7adf5087c39d7c7f1bbb235057133"
 },
 "/felgen/work-vs-xv-design-19-zoll-5x120/": {
-"d": "2026-12-19",
-"h": "b06f26a416eb4fae4b7fa8aa5f554a9953169bd1"
+"d": "2026-12-20",
+"h": "cec6e23c291d78dddb6475ebb94c451d80f7715b"
 },
 "/felgen/ykw-5-speichen-design-17-zoll-5x100-5x114.3/": {
 "d": "2026-12-19",
